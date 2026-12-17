@@ -1,0 +1,6 @@
+@inproceedings{cazenavette2026drifting,
+  title={Dataset Distillation via Drifting},
+  author={Cazenavette, George and Quan, Angelina and Daras, Giannis and Torralba, Antonio and Sitzmann, Vincent},
+  booktitle={Proceedings of the Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2026}
+}
