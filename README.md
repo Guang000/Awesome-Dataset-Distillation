@@ -22,6 +22,7 @@ In recent years (2022-now), dataset distillation has gained increasing attention
 ## Latest Updates
 + [2026/12/17] [Dataset Distillation via Drifting](https://arxiv.org/abs/2611.16642) (George Cazenavette et al., NeurIPS 2026) [:globe_with_meridians:](https://drifting-distillation.github.io/) [:octocat:](https://github.com/GeorgeCazenavette/drifting-distillation) [:book:](./citations/cazenavette2026drifting.txt)
 + [2026/12/17] [Temporal Prototype Alignment for Frozen-Feature Dataset Distillation](https://openreview.net/forum?id=rX3bv5k1ck) (Rui Ding et al., NeurIPS 2026) [:globe_with_meridians:](https://ruiding1.github.io/TPA-project/) [:book:](./citations/ding2026tpa.txt)
++ [2026/12/17] [High Performance Differentially Private Fine-Tuning using Dataset Distillation](https://openreview.net/forum?id=OeKp0prARQ) (Noel Loo et al., NeurIPS 2026) [:book:](./citations/loo2026high.txt)
 + [2026/12/17] [Model Distribution-Aware Multimodal Dataset Distillation](https://arxiv.org/abs/2611.16418) (Jiajun Shen & Yonglin Wu et al., NeurIPS 2026) [:octocat:](https://github.com/Jun-Shen04-Jia/MDA-DD) [:book:](./citations/shen2026mda.txt)
 + [2026/11/02] [S2-RL: Sample-Set Dual Reinforcement Learning for Generative Semantic Segmentation Dataset Distillation](https://arxiv.org/abs/2610.35491) (Haoyu Wang et al., NeurIPS 2026) [:globe_with_meridians:](https://00why00.github.io/S2RL/) [:octocat:](https://github.com/00why00/S2RL) [:book:](./citations/wang2026s2rl.txt)
 + [2026/11/02] [X-AVDD: Cross-Attentive Audio-Visual Dataset Distillation](https://arxiv.org/abs/2610.13687) (Saumyaranjan Mohanty et al., NeurIPS 2026) [:book:](./citations/mohanty2026xavdd.txt)
@@ -420,6 +421,7 @@ In recent years (2022-now), dataset distillation has gained increasing attention
 + [Poisoned Distillation: Injecting Backdoors into Distilled Datasets Without Raw Data Access](https://arxiv.org/abs/2502.04229) (Ziyuan Yang et al., AAAI 2026) [:book:](./citations/yang2026pd.txt)
 + [DP-GENG: Differentially Private Dataset Distillation Guided by DP-Generated Data](https://arxiv.org/abs/2511.09876) (Shuo Shi et al., AAAI 2026) [:book:](./citations/shi2026dpgeng.txt)
 + [Attention Hijacking: Backdooring Text Dataset Distillation via Semantic Anchors](https://openreview.net/forum?id=g4BWfkULIo) (Hang Ren et al., ICML 2026) [:book:](./citations/ren2026attention.txt)
++ [High Performance Differentially Private Fine-Tuning using Dataset Distillation](https://openreview.net/forum?id=OeKp0prARQ) (Noel Loo et al., NeurIPS 2026) [:book:](./citations/loo2026high.txt)
 
 <a name="medical" />
 
