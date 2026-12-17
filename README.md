@@ -1,7 +1,7 @@
 # Awesome Dataset Distillation 
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-371-FF6F00" alt="PaperNum"/> ![Stars](https://img.shields.io/github/stars/Guang000/Awesome-Dataset-Distillation?color=yellow&label=Stars) ![Forks](https://img.shields.io/github/forks/Guang000/Awesome-Dataset-Distillation?color=green&label=Forks)
+<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-373-FF6F00" alt="PaperNum"/> ![Stars](https://img.shields.io/github/stars/Guang000/Awesome-Dataset-Distillation?color=yellow&label=Stars) ![Forks](https://img.shields.io/github/forks/Guang000/Awesome-Dataset-Distillation?color=green&label=Forks)
 
 **Awesome Dataset Distillation** provides the most comprehensive and detailed information on the Dataset Distillation field.
 
@@ -20,12 +20,15 @@ In recent years (2022-now), dataset distillation has gained increasing attention
 + :book: `bibtex`
 
 ## Latest Updates
++ [2026/12/17] [Dataset Distillation via Drifting](https://arxiv.org/abs/2611.16642) (George Cazenavette et al., NeurIPS 2026) [:globe_with_meridians:](https://drifting-distillation.github.io/) [:octocat:](https://github.com/GeorgeCazenavette/drifting-distillation) [:book:](./citations/cazenavette2026drifting.txt)
++ [2026/12/17] [Temporal Prototype Alignment for Frozen-Feature Dataset Distillation](https://openreview.net/forum?id=rX3bv5k1ck) (Rui Ding et al., NeurIPS 2026) [:globe_with_meridians:](https://ruiding1.github.io/TPA-project/) [:book:](./citations/ding2026tpa.txt)
 + [2026/12/17] [Model Distribution-Aware Multimodal Dataset Distillation](https://arxiv.org/abs/2611.16418) (Jiajun Shen & Yonglin Wu et al., NeurIPS 2026) [:octocat:](https://github.com/Jun-Shen04-Jia/MDA-DD) [:book:](./citations/shen2026mda.txt)
 + [2026/11/02] [S2-RL: Sample-Set Dual Reinforcement Learning for Generative Semantic Segmentation Dataset Distillation](https://arxiv.org/abs/2610.35491) (Haoyu Wang et al., NeurIPS 2026) [:globe_with_meridians:](https://00why00.github.io/S2RL/) [:octocat:](https://github.com/00why00/S2RL) [:book:](./citations/wang2026s2rl.txt)
 + [2026/11/02] [X-AVDD: Cross-Attentive Audio-Visual Dataset Distillation](https://arxiv.org/abs/2610.13687) (Saumyaranjan Mohanty et al., NeurIPS 2026) [:book:](./citations/mohanty2026xavdd.txt)
 + [2026/11/02] [Rethinking Dataset Distillation for Classification: Do Distilled Sets Outperform Coresets?](https://arxiv.org/abs/2606.18209) (Trisha Mittal & Akshay Mehra et al., NeurIPS 2026) [:book:](./citations/mittal2026rethinking.txt)
 + [2026/11/02] [D3S2: Diffusion-Guided Dataset Distillation for Semantic Segmentation](https://arxiv.org/abs/2605.25022) (Wenjie Zheng et al., NeurIPS 2026) [:book:](./citations/zheng2026d3s2.txt)
 + [2026/11/02] [Closed-Form Linear-Probe Dataset Distillation for Pre-trained Vision Models](https://arxiv.org/abs/2605.07194) (Bincheng Peng & Guang Li et al., NeurIPS 2026) [:globe_with_meridians:](https://guang000.github.io/CLP-DD-Webpage/) [:octocat:](https://github.com/Guang000/CLP-DD) [:book:](./citations/peng2026clpdd.txt)
++ [2026/11/02] [Path-Guided Flow Matching for Dataset Distillation](https://arxiv.org/abs/2602.05616) (Xuhui Li & Zixu Wu et al., NeurIPS 2026) [:book:](./citations/li2026flow.txt)
 + [2026/11/02] [Efficient Dataset Distillation for Pre-Trained Self-Supervised Models via Statistical Flow Matching](https://arxiv.org/abs/2602.05391) (Qianxin Xia et al., NeurIPS 2026) [:octocat:](https://github.com/einsteinxia/SFM) [:book:](./citations/xia2026efficient.txt)
 + [2026/11/02] [DD-Ranking: Rethinking the Evaluation of Dataset Distillation](https://arxiv.org/abs/2505.13300) (Zekai Li & Xinhao Zhong et al., NeurIPS 2026) [:globe_with_meridians:](https://nus-hpc-ai-lab.github.io/DD-Ranking/) [:octocat:](https://github.com/NUS-HPC-AI-Lab/DD-Ranking) [:book:](./citations/li2026ranking.txt)
 
@@ -214,7 +217,7 @@ In recent years (2022-now), dataset distillation has gained increasing attention
 + [ProtoVAR: Efficient Dataset Distillation via Prototype-Guided Visual Autoregressive Modeling](https://openreview.net/forum?id=5YvTHX0QS9) (Mingyu Wang et al., ICML 2026) [:book:](./citations/protovar2026.txt)
 
 #### Flow
-+ [Path-Guided Flow Matching for Dataset Distillation](https://arxiv.org/abs/2602.05616) (Xuhui Li et al., 2026) [:book:](./citations/li2026flow.txt)
++ [Path-Guided Flow Matching for Dataset Distillation](https://arxiv.org/abs/2602.05616) (Xuhui Li & Zixu Wu et al., NeurIPS 2026) [:book:](./citations/li2026flow.txt)
 
 <a name="optimization" />
 
@@ -346,6 +349,8 @@ In recent years (2022-now), dataset distillation has gained increasing attention
 + [Dataset Distillation for Pre-Trained Self-Supervised Vision Models](https://arxiv.org/abs/2511.16674) (George Cazenavette et al., NeurIPS 2025) [:globe_with_meridians:](https://linear-gradient-matching.github.io/) [:octocat:](https://github.com/GeorgeCazenavette/linear-gradient-matching) [:book:](./citations/cazenavette2025dataset.txt)
 + [Efficient Dataset Distillation for Pre-Trained Self-Supervised Models via Statistical Flow Matching](https://arxiv.org/abs/2602.05391) (Qianxin Xia et al., NeurIPS 2026) [:octocat:](https://github.com/einsteinxia/SFM) [:book:](./citations/xia2026efficient.txt)
 + [Closed-Form Linear-Probe Dataset Distillation for Pre-trained Vision Models](https://arxiv.org/abs/2605.07194) (Bincheng Peng & Guang Li et al., NeurIPS 2026) [:globe_with_meridians:](https://guang000.github.io/CLP-DD-Webpage/) [:octocat:](https://github.com/Guang000/CLP-DD) [:book:](./citations/peng2026clpdd.txt)
++ [Dataset Distillation via Drifting](https://arxiv.org/abs/2611.16642) (George Cazenavette et al., NeurIPS 2026) [:globe_with_meridians:](https://drifting-distillation.github.io/) [:octocat:](https://github.com/GeorgeCazenavette/drifting-distillation) [:book:](./citations/cazenavette2026drifting.txt)
++ [Temporal Prototype Alignment for Frozen-Feature Dataset Distillation](https://openreview.net/forum?id=rX3bv5k1ck) (Rui Ding et al., NeurIPS 2026) [:globe_with_meridians:](https://ruiding1.github.io/TPA-project/) [:book:](./citations/ding2026tpa.txt)
 + [Self-Supervised Representation-Guided Generative Dataset Distillation](https://arxiv.org/abs/2608.03218) (Mingzhuo Li & Guang Li et al., arXiv 2026) [:book:](./citations/li2026selfsupervised.txt)
 
 <a name="benchmark" />
