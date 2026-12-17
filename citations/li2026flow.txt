@@ -1,6 +1,6 @@
-@article{li2026flow,
+@inproceedings{li2026flow,
   title={Path-Guided Flow Matching for Dataset Distillation},
-  author={Li, Xuhui and Luo, Zhengquan and Liu, Xiwei and Yu, Yongqiang and Xu, Zhiqiang},
-  journal={arXiv preprint arXiv:2602.05616},
+  author={Li, Xuhui and Wu, Zixu and Luo, Zhengquan and Liu, Xiwei and Yu, Yongqiang and Hong, Zixiang and Xu, Zhiqiang},
+  booktitle={Proceedings of the Advances in Neural Information Processing Systems (NeurIPS)},
   year={2026}
 }
