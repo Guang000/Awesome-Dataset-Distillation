@@ -1,0 +1,6 @@
+@inproceedings{ding2026tpa,
+  title={Temporal Prototype Alignment for Frozen-Feature Dataset Distillation},
+  author={Ding, Rui and Hu, Jing and Chen, Mei and Wu, Xi and Zhou, Hualin and Wu, Fan and Guo, Kehua and Gu, Tao},
+  booktitle={Proceedings of the Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2026}
+}
