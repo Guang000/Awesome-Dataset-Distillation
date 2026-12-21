@@ -1,4 +1,38 @@
 {
+  "2026/12/17": [
+    {
+      "title": "Dataset Distillation via Drifting",
+      "author": "George Cazenavette et al., NeurIPS 2026",
+      "github": "https://github.com/GeorgeCazenavette/drifting-distillation ",
+      "url": "https://arxiv.org/abs/2611.16642",
+      "cite": "cazenavette2026drifting",
+      "website": "https://drifting-distillation.github.io/ "
+    },
+    {
+      "title": "Temporal Prototype Alignment for Frozen-Feature Dataset Distillation",
+      "author": "Rui Ding et al., NeurIPS 2026",
+      "github": null,
+      "url": "https://openreview.net/forum?id=rX3bv5k1ck",
+      "cite": "ding2026tpa",
+      "website": "https://ruiding1.github.io/TPA-project/ "
+    },
+    {
+      "title": "High Performance Differentially Private Fine-Tuning using Dataset Distillation",
+      "author": "Noel Loo et al., NeurIPS 2026",
+      "github": null,
+      "url": "https://openreview.net/forum?id=OeKp0prARQ",
+      "cite": "loo2026high",
+      "website": null
+    },
+    {
+      "title": "Model Distribution-Aware Multimodal Dataset Distillation",
+      "author": "Jiajun Shen & Yonglin Wu et al., NeurIPS 2026",
+      "github": "https://github.com/Jun-Shen04-Jia/MDA-DD ",
+      "url": "https://arxiv.org/abs/2611.16418",
+      "cite": "shen2026mda",
+      "website": null
+    }
+  ],
   "2026/11/02": [
     {
       "title": "S2-RL: Sample-Set Dual Reinforcement Learning for Generative Semantic Segmentation Dataset Distillation",
@@ -39,6 +73,14 @@
       "url": "https://arxiv.org/abs/2605.07194",
       "cite": "peng2026clpdd",
       "website": "https://guang000.github.io/CLP-DD-Webpage/ "
+    },
+    {
+      "title": "Path-Guided Flow Matching for Dataset Distillation",
+      "author": "Xuhui Li & Zixu Wu et al., NeurIPS 2026",
+      "github": null,
+      "url": "https://arxiv.org/abs/2602.05616",
+      "cite": "li2026flow",
+      "website": null
     },
     {
       "title": "Efficient Dataset Distillation for Pre-Trained Self-Supervised Models via Statistical Flow Matching",

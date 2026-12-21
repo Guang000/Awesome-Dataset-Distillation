@@ -745,6 +745,14 @@
         "url": "https://arxiv.org/abs/2412.09959",
         "cite": "zhong2026towards",
         "website": null
+      },
+      {
+        "title": "Disentangled Embedding Optimization for Diffusion-Based Dataset Distillation",
+        "author": "Hongcheng Li et al., MM 2026",
+        "github": null,
+        "url": "https://arxiv.org/abs/2611.16224",
+        "cite": "li2026deo",
+        "website": null
       }
     ],
     "_var": [
@@ -768,7 +776,7 @@
     "_flow": [
       {
         "title": "Path-Guided Flow Matching for Dataset Distillation",
-        "author": "Xuhui Li et al., 2026",
+        "author": "Xuhui Li & Zixu Wu et al., NeurIPS 2026",
         "github": null,
         "url": "https://arxiv.org/abs/2602.05616",
         "cite": "li2026flow",
@@ -1530,6 +1538,14 @@
         "url": "https://arxiv.org/abs/2610.13687",
         "cite": "mohanty2026xavdd",
         "website": null
+      },
+      {
+        "title": "Model Distribution-Aware Multimodal Dataset Distillation",
+        "author": "Jiajun Shen & Yonglin Wu et al., NeurIPS 2026",
+        "github": "https://github.com/Jun-Shen04-Jia/MDA-DD ",
+        "url": "https://arxiv.org/abs/2611.16418",
+        "cite": "shen2026mda",
+        "website": null
       }
     ],
     "self": [
@@ -1596,6 +1612,22 @@
         "url": "https://arxiv.org/abs/2605.07194",
         "cite": "peng2026clpdd",
         "website": "https://guang000.github.io/CLP-DD-Webpage/ "
+      },
+      {
+        "title": "Dataset Distillation via Drifting",
+        "author": "George Cazenavette et al., NeurIPS 2026",
+        "github": "https://github.com/GeorgeCazenavette/drifting-distillation ",
+        "url": "https://arxiv.org/abs/2611.16642",
+        "cite": "cazenavette2026drifting",
+        "website": "https://drifting-distillation.github.io/ "
+      },
+      {
+        "title": "Temporal Prototype Alignment for Frozen-Feature Dataset Distillation",
+        "author": "Rui Ding et al., NeurIPS 2026",
+        "github": null,
+        "url": "https://openreview.net/forum?id=rX3bv5k1ck",
+        "cite": "ding2026tpa",
+        "website": "https://ruiding1.github.io/TPA-project/ "
       },
       {
         "title": "Self-Supervised Representation-Guided Generative Dataset Distillation",
@@ -1927,6 +1959,14 @@
         "github": null,
         "url": "https://openreview.net/forum?id=g4BWfkULIo",
         "cite": "ren2026attention",
+        "website": null
+      },
+      {
+        "title": "High Performance Differentially Private Fine-Tuning using Dataset Distillation",
+        "author": "Noel Loo et al., NeurIPS 2026",
+        "github": null,
+        "url": "https://openreview.net/forum?id=OeKp0prARQ",
+        "cite": "loo2026high",
         "website": null
       }
     ],
