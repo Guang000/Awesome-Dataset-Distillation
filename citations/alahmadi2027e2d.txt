@@ -1,0 +1,8 @@
+@InProceedings{Alahmadi_2027_WACV,
+    author    = {Alahmadi, Muhammad J. and Gao, Peng and Wang, Feiyi and Xu, Dongkuan},
+    title     = {Accelerating Large-Scale Dataset Distillation via Exploration-Exploitation Optimization},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+    month     = {January},
+    year      = {2027},
+    pages     = {1600-1610}
+}

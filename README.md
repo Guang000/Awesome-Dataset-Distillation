@@ -1,7 +1,7 @@
 # Awesome Dataset Distillation 
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-374-FF6F00" alt="PaperNum"/> ![Stars](https://img.shields.io/github/stars/Guang000/Awesome-Dataset-Distillation?color=yellow&label=Stars) ![Forks](https://img.shields.io/github/forks/Guang000/Awesome-Dataset-Distillation?color=green&label=Forks)
+<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-375-FF6F00" alt="PaperNum"/> ![Stars](https://img.shields.io/github/stars/Guang000/Awesome-Dataset-Distillation?color=yellow&label=Stars) ![Forks](https://img.shields.io/github/forks/Guang000/Awesome-Dataset-Distillation?color=green&label=Forks)
 
 **Awesome Dataset Distillation** provides the most comprehensive and detailed information on the Dataset Distillation field.
 
@@ -20,6 +20,7 @@ In recent years (2022-now), dataset distillation has gained increasing attention
 + :book: `bibtex`
 
 ## Latest Updates
++ [2026/12/22] [Accelerating Large-Scale Dataset Distillation via Exploration-Exploitation Optimization](https://arxiv.org/abs/2602.15277) (Muhammad J. Alahmadi et al., WACV 2027) [:octocat:](https://github.com/ncsu-dk-lab/E2D) [:book:](./citations/alahmadi2027e2d.txt)
 + [2026/12/17] [Dataset Distillation via Drifting](https://arxiv.org/abs/2611.16642) (George Cazenavette et al., NeurIPS 2026) [:globe_with_meridians:](https://drifting-distillation.github.io/) [:octocat:](https://github.com/GeorgeCazenavette/drifting-distillation) [:book:](./citations/cazenavette2026drifting.txt)
 + [2026/12/17] [Temporal Prototype Alignment for Frozen-Feature Dataset Distillation](https://openreview.net/forum?id=rX3bv5k1ck) (Rui Ding et al., NeurIPS 2026) [:globe_with_meridians:](https://ruiding1.github.io/TPA-project/) [:book:](./citations/ding2026tpa.txt)
 + [2026/12/17] [High Performance Differentially Private Fine-Tuning using Dataset Distillation](https://openreview.net/forum?id=OeKp0prARQ) (Noel Loo et al., NeurIPS 2026) [:book:](./citations/loo2026high.txt)
@@ -317,7 +318,8 @@ In recent years (2022-now), dataset distillation has gained increasing attention
 + [Condensing Large-Scale Datasets Directly with Minimal Information Loss](https://arxiv.org/abs/2607.00916) (Xinyi Shang & Peng Sun & Bei Shi et al., ECCV 2026) [:octocat:](https://github.com/LINs-lab/CIM) [:book:](./citations/shang2026cim.txt)
 + [Flash-DD: An Ultra Parameter-Efficient Approach to Dataset Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37086-0_30) (Ruonan Yu et al., ECCV 2026) [:book:](./citations/yu2026flashdd.txt)
 + [PSM: Dataset Distillation Based on Precise Statistical Matching by Difficulty](https://arxiv.org/abs/2609.34299) (Hongxu Ma & Guang Li et al., arXiv 2026) [:book:](./citations/ma2026psm.txt)
-
++ [Accelerating Large-Scale Dataset Distillation via Exploration-Exploitation Optimization](https://arxiv.org/abs/2602.15277) (Muhammad J. Alahmadi et al., WACV 2027) [:octocat:](https://github.com/ncsu-dk-lab/E2D) [:book:](./citations/alahmadi2027e2d.txt)
+  
 <a name="multi" />
 
 ### Multimodal Distillation
