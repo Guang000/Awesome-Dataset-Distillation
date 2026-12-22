@@ -20,7 +20,7 @@ In recent years (2022-now), dataset distillation has gained increasing attention
 + :book: `bibtex`
 
 ## Latest Updates
-+ [2026/12/13] [Accelerating Large-Scale Dataset Distillation via Exploration-Exploitation Optimization](https://arxiv.org/abs/2602.15277) (Muhammad J. Alahmadi et al., WACV 2027) [:octocat:](https://github.com/ncsu-dk-lab/E2D) [:book:](./citations/alahmadi2027e2d.txt)
++ [2026/12/22] [Accelerating Large-Scale Dataset Distillation via Exploration-Exploitation Optimization](https://arxiv.org/abs/2602.15277) (Muhammad J. Alahmadi et al., WACV 2027) [:octocat:](https://github.com/ncsu-dk-lab/E2D) [:book:](./citations/alahmadi2027e2d.txt)
 + [2026/12/17] [Dataset Distillation via Drifting](https://arxiv.org/abs/2611.16642) (George Cazenavette et al., NeurIPS 2026) [:globe_with_meridians:](https://drifting-distillation.github.io/) [:octocat:](https://github.com/GeorgeCazenavette/drifting-distillation) [:book:](./citations/cazenavette2026drifting.txt)
 + [2026/12/17] [Temporal Prototype Alignment for Frozen-Feature Dataset Distillation](https://openreview.net/forum?id=rX3bv5k1ck) (Rui Ding et al., NeurIPS 2026) [:globe_with_meridians:](https://ruiding1.github.io/TPA-project/) [:book:](./citations/ding2026tpa.txt)
 + [2026/12/17] [High Performance Differentially Private Fine-Tuning using Dataset Distillation](https://openreview.net/forum?id=OeKp0prARQ) (Noel Loo et al., NeurIPS 2026) [:book:](./citations/loo2026high.txt)
