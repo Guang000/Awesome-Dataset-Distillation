@@ -1,0 +1,7 @@
+@inproceedings{yim2027patch,
+  title={Patch-Level Codebook Parameterization for Dataset Distillation},
+  author={Yim, Jae-Young and Lee, Hwalmin and Kim, Minkyung and Sim, Jae-Young},
+  booktitle={Proceedings of the International Conference on Learning Representations (ICLR)},
+  year={2027},
+  url={https://openreview.net/forum?id=X5cOmaVRdz}
+}
